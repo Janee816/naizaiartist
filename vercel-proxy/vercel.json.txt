@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "https://domain.cargo.site/$1"
+    }
+  ]
+}
